@@ -1,13 +1,13 @@
 # Phase 4 — Research Paper Writing & Final Submission
 ## FedZT-Edge: Federated, Zero-Trust, WebAssembly-Based IDS for Edge Networks
 
-**Authors:** Mohid Abbas (24i-0074) · Ali Khan (24i-0069)  
+**Authors:** Mohid Abbas · Ali Khan  
 **Course:** Computer Networks (BS DS/AI) — FAST-NUCES, Fall 2026  
 ## Build the manuscript
 
 Use [main.tex](main.tex) with the included class, bibliography styles and figures. Compile with pdfLaTeX in Overleaf or run `latexmk -pdf main.tex` in this folder. For Overleaf, upload the folder contents together and select `main.tex` as the main document.
 
-[Download the existing paper](24i-0069_24i-0074_Cnet_Phase_4.pdf) or inspect [the plotting script](generate_figures.py). Regenerating the figures reads saved logs from the sibling Phase 3 folder and replaces the PNG outputs.
+[Download the existing paper](fedzt-edge-paper.pdf) or inspect [the plotting script](generate_figures.py). Regenerating the figures reads saved logs from the sibling Phase 3 folder and replaces the PNG outputs.
 
 ## Source files
 

@@ -1,7 +1,7 @@
 @echo off
 echo ======================================================================
 echo  FedZT-Edge Phase 3 Research Implementation & Evaluation Runner
-echo  Authors: Mohid Abbas (24i-0074) & Ali Khan (24i-0069)
+echo  Authors: Mohid Abbas and Ali Khan
 echo ======================================================================
 
 echo [1/3] Running Unit Test Suite...

@@ -24,6 +24,8 @@ __pycache__/
 # Reference papers and assignment instructions
 /phasse 2 papers/
 /*.pdf
+!/phase-1-literature-review.pdf
+!/phase-2-research-methodology.pdf
 /Phase 3/Phase 03 - Implementation.pdf
 /Phase 4/Phase_04_-_Research_Paper_Writing.pdf
 /Phase 4/instruction.png

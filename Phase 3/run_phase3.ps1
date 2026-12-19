@@ -1,7 +1,7 @@
 # FedZT-Edge Phase 3 PowerShell Execution Script
 Write-Host "======================================================================" -ForegroundColor Cyan
 Write-Host " FedZT-Edge Phase 3 Research Implementation & Evaluation Runner" -ForegroundColor Cyan
-Write-Host " Authors: Mohid Abbas (24i-0074) & Ali Khan (24i-0069)" -ForegroundColor Cyan
+Write-Host " Authors: Mohid Abbas & Ali Khan" -ForegroundColor Cyan
 Write-Host "======================================================================" -ForegroundColor Cyan
 
 Write-Host "`n[1/3] Running Unit Test Suite..." -ForegroundColor Yellow

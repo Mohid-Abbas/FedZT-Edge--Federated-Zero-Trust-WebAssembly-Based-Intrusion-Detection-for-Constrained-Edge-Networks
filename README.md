@@ -4,7 +4,7 @@
 
 Can an edge network coordinate intrusion detection while keeping training records local? FedZT-Edge explores that question with federated learning, a client update filter and an adaptive trust policy. The study compares seven configurations on two traffic samples.
 
-[Implementation](Phase%203/src/) · [Tests](Phase%203/tests/) · [Experiment tables](Phase%203/results/tables/) · [Research paper](Phase%204/24i-0069_24i-0074_Cnet_Phase_4.pdf) · [Poster](Phase%205/24i0069_24i0074_poster_FINAL.pdf)
+[Implementation](Phase%203/src/) · [Tests](Phase%203/tests/) · [Experiment tables](Phase%203/results/tables/) · [Research paper](Phase%204/fedzt-edge-paper.pdf) · [Poster](Phase%205/fedzt-edge-poster.pdf)
 
 ## What the experiments show
 

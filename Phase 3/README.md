@@ -197,6 +197,6 @@ The complete academic report is written in Overleaf-ready LaTeX:
 - **Formatting:** Self-contained, includes tables, TikZ diagrams, and citations matching Phase 1 & Phase 2.
 
 ---
-**Authors:** Mohid Abbas (24i-0074), Ali Khan (24i-0069)  
+**Authors:** Mohid Abbas, Ali Khan  
 **Institution:** FAST National University of Computer and Emerging Sciences (FAST-NUCES)  
 **Course:** Computer Networks (CS Fall 2026)
