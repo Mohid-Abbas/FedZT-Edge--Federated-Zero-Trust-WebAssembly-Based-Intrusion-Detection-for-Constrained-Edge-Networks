@@ -1,0 +1,30 @@
+# Development files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.joblib
+*.pt
+*.pth
+*.zip
+*.aux
+*.log
+*.out
+*.synctex.gz
+.vscode/
+.idea/
+.DS_Store
+# Derived and downloaded data
+/Phase 3/data/raw/
+/Phase 3/data/processed/
+# Reference papers and assignment instructions
+/phasse 2 papers/
+/*.pdf
+/Phase 3/Phase 03 - Implementation.pdf
+/Phase 4/Phase_04_-_Research_Paper_Writing.pdf
+/Phase 4/instruction.png
+/Phase 4/rubric.png
